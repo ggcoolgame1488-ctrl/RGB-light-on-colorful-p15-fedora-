@@ -7,3 +7,6 @@ To install, simply clone my repo or download the file, then grant permissions us
 
 
 вообще да я понимаю что это навайкожено но оно работатает и вам геморая меньше
+
+
+работает вроде только для colorful p15 ## но можете проверять на ваших ничего страшного не будет 
