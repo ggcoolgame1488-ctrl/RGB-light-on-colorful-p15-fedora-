@@ -1,2 +1,5 @@
 # RGB-light-on-colorful-p15-fedora-
 This is my fork; it includes an installation menu and features color-matching based on your wallpaper, designed for Noctalia v5.
+
+
+To install, simply clone my repo or download the file, then grant permissions using `chmod +x /path-to-executable-file` — and that’s it.
