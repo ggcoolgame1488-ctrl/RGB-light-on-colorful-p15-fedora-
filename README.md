@@ -12,4 +12,4 @@ To install, simply clone my repo or download the file, then grant permissions us
 работает вроде только для colorful p15 ## но можете проверять на ваших ничего страшного не будет 
 
 
-а это не сам драйвер а лишь патч к tuxedo 
+тут вам будет установлено всё что надо для работы подсветки также есть gui он отрывается командой kbdlight-gui
