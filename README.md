@@ -13,3 +13,5 @@ To install, simply clone my repo or download the file, then grant permissions us
 
 
 тут вам будет установлено всё что надо для работы подсветки также есть gui он отрывается командой kbdlight-gui
+
+или же есть более с более полной настройкой он уже открывается по пути ~/.local/bin/p15-kbdlight-gui
